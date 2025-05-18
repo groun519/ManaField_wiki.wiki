@@ -6,8 +6,7 @@
 <details>
   <summary>(제목미정)</summary>
 
-  - [프롤로그](https://github.com/groun519/Novel_repo/wiki/rkdals_0)
-  - [1화](https://github.com/groun519/Novel_repo/wiki/rkdals_1)
+  - [종족](https://github.com/groun519/ManaFeild_wiki/wiki/종족)
   - [2화](https://github.com/groun519/Novel_repo/wiki/rkdals_2)
   - [3화](https://github.com/groun519/Novel_repo/wiki/rkdals_3)
   - [4화](https://github.com/groun519/Novel_repo/wiki/rkdals_4)
