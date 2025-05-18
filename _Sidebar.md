@@ -23,7 +23,7 @@
 <details>
   <summary>변온 술식</summary>
 
-  - [얼음 술식](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)
+  - [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)
 </details>
 
 
