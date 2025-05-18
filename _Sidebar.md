@@ -21,10 +21,9 @@
 ## 원소 마법
 
 <details>
-  <summary>
-[온도 조작](https://github.com/groun519/ManaField_wiki/wiki/온도조작)</summary>
+  <summary>변온 술식</summary>
 
-  - [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)
+  - [얼음 술식](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)
 </details>
 
 
