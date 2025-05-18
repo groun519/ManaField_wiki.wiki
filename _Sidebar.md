@@ -20,8 +20,9 @@
 
 <details>
   <summary>원소 마법</summary>
-
+    <details>
   - [온도 마법](https://github.com/groun519/ManaField_wiki/wiki/온도마법)
+    </details>
 </details>
 
 ## 검술
