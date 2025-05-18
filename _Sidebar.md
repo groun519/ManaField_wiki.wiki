@@ -4,18 +4,8 @@
 ## 세계관
 
 <details>
-  <summary>(제목미정)</summary>
-
-  - [종족](https://github.com/groun519/ManaField_wiki/wiki/종족)
-  - [2화](https://github.com/groun519/Novel_repo/wiki/rkdals_2)
-  - [3화](https://github.com/groun519/Novel_repo/wiki/rkdals_3)
-  - [4화](https://github.com/groun519/Novel_repo/wiki/rkdals_4)
-  - [5화](https://github.com/groun519/Novel_repo/wiki/rkdals_5)
-  - [6화](https://github.com/groun519/Novel_repo/wiki/rkdals_6)
-  - [7화](https://github.com/groun519/Novel_repo/wiki/rkdals_7)
-  - [8화](https://github.com/groun519/Novel_repo/wiki/rkdals_8)
-  - [9화](https://github.com/groun519/Novel_repo/wiki/rkdals_9)
-  - [10화](https://github.com/groun519/Novel_repo/wiki/rkdals_10)
+  <summary>(종족)</summary>
+  - [정령](https://github.com/groun519/ManaField_wiki/wiki/정령)
 </details>
 
 
