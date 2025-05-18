@@ -24,6 +24,8 @@
   <summary>변온 술식</summary>
 
   - [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)
+  - [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)
+  - [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)
 </details>
 
 
