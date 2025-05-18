@@ -1,7 +1,7 @@
 >  !Mana Feild!
 
 
-## 세계관
+# 세계관
 
 <details>
   <summary>종족</summary>
@@ -16,10 +16,9 @@
 
 
 
-## 마법
+# 마법
 
-***
-### 원소 마법
+## 원소 마법
 
 <details>
   <summary>온도 조작</summary>
@@ -29,7 +28,7 @@
 
 
 
-## 검술
+# 검술
   - [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)
 <details>
 
