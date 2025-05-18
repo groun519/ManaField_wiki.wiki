@@ -6,7 +6,7 @@
 <details>
   <summary>(제목미정)</summary>
 
-  - [종족](https://github.com/groun519/ManaFeild_wiki/wiki/종족)
+  - [종족](https://github.com/groun519/ManaFeild_wiki/wiki/jongjok)
   - [2화](https://github.com/groun519/Novel_repo/wiki/rkdals_2)
   - [3화](https://github.com/groun519/Novel_repo/wiki/rkdals_3)
   - [4화](https://github.com/groun519/Novel_repo/wiki/rkdals_4)
