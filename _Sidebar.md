@@ -4,12 +4,12 @@
 ## 세계관
 
 <details>
-  <summary>(종족)</summary>
+  <summary>종족</summary>
 
   - [정령](https://github.com/groun519/ManaField_wiki/wiki/정령)
 </details>
 <details>
-  <summary>(질병)</summary>
+  <summary>질병</summary>
 
   - [마나 감염](https://github.com/groun519/ManaField_wiki/wiki/마나감염)
 </details>
@@ -19,7 +19,7 @@
 ## 마법
 
 <details>
-  <summary>(원소 마법)</summary>
+  <summary>원소 마법</summary>
 
   - [온도 마법](https://github.com/groun519/ManaField_wiki/wiki/온도마법)
 </details>
