@@ -17,9 +17,11 @@
 
 
 ## 마법
-* 온도 조작
+
+* 원소 마법
+
 <details>
-  <summary>원소 마법</summary>
+  <summary>온도 조작</summary>
 
   - [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/온도마법)
 </details>
