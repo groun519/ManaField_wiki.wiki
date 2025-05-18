@@ -34,26 +34,27 @@
   - [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)
 <details>
 
-  <summary>(중검)</summary>
+  <summary>중검</summary>
 
   - [중검식](https://github.com/groun519/ManaField_wiki/wiki/중검식)
 </details>
 <details>
-  <summary>(환검)</summary>
+  <summary>환검</summary>
 
   - [환검식](https://github.com/groun519/ManaField_wiki/wiki/환검식)
 </details>
 <details>
-  <summary>(쾌검)</summary>
+  <summary>쾌검</summary>
 
   - [쾌검식](https://github.com/groun519/ManaField_wiki/wiki/쾌검식)
 </details>
 <details>
-  <summary>(유검)</summary>
+  <summary>유검</summary>
 
   - [유검식](https://github.com/groun519/ManaField_wiki/wiki/유검식)
 </details>
 <details>
-  <summary>(기타)</summary>
+  <summary>기타</summary>
 
+  - [발검](https://github.com/groun519/ManaField_wiki/wiki/발검)
 </details>
