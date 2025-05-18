@@ -5,6 +5,7 @@
 
 <details>
   <summary>(종족)</summary>
+
   - [정령](https://github.com/groun519/ManaField_wiki/wiki/정령)
 </details>
 
