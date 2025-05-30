@@ -25,6 +25,12 @@
 ## 설정
 
 <details>
+  <summary>모험가</summary>
+
+  - [등급](https://github.com/groun519/ManaField_wiki/wiki/모험가등급)
+</details>
+
+<details>
   <summary>질병</summary>
 
   - [마나 감염](https://github.com/groun519/ManaField_wiki/wiki/마나감염)
