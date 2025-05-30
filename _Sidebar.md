@@ -7,6 +7,11 @@
   <summary>종족</summary>
 
   - [정령](https://github.com/groun519/ManaField_wiki/wiki/정령)
+  - [엘프](https://github.com/groun519/ManaField_wiki/wiki/엘프)
+  - [오크](https://github.com/groun519/ManaField_wiki/wiki/오크)
+  - [인간](https://github.com/groun519/ManaField_wiki/wiki/인간)
+  - [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)
+  - [고블린](https://github.com/groun519/ManaField_wiki/wiki/고블린)
 </details>
 <details>
   <summary>질병</summary>
