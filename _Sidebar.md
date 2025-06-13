@@ -40,6 +40,8 @@
 
 # 마법
 
+  - [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)
+
 ## 원소 마법
 
 <details>
