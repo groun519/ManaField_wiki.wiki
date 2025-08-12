@@ -21,29 +21,29 @@
 
 # 마법
 
-3. [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)  
-    3.1 [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)  
-    3.2 [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)  
-    3.3 [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)  
-    3.4 [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)  
+1. [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)  
+    1.1 [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)  
+    1.2 [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)  
+    1.3 [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)  
+    1.4 [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)  
 
-4. 원소 마법  
-    4.1 온도
-        4.1.1 [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
-        4.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
-        4.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
+2. 원소 마법  
+    2.1 온도
+        2.1.1 [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
+        2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
+        2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
 
 
 <!-- # 검술
 
-5. [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)  
-    5.1 중검  
-        5.1.1 [중검식](https://github.com/groun519/ManaField_wiki/wiki/중검식)  
-    5.2 환검  
-        5.2.1 [환검식](https://github.com/groun519/ManaField_wiki/wiki/환검식)  
-    5.3 쾌검  
-        5.3.1 [쾌검식](https://github.com/groun519/ManaField_wiki/wiki/쾌검식)  
-    5.4 유검  
-        5.4.1 [유검식](https://github.com/groun519/ManaField_wiki/wiki/유검식)  
-    5.5 기타  
-        5.5.1 [발검](https://github.com/groun519/ManaField_wiki/wiki/발검)   -->
+1. [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)  
+    1.1 중검  
+        1.1.1 [중검식](https://github.com/groun519/ManaField_wiki/wiki/중검식)  
+    1.2 환검  
+        1.2.1 [환검식](https://github.com/groun519/ManaField_wiki/wiki/환검식)  
+    1.3 쾌검  
+        1.3.1 [쾌검식](https://github.com/groun519/ManaField_wiki/wiki/쾌검식)  
+    1.4 유검  
+        1.4.1 [유검식](https://github.com/groun519/ManaField_wiki/wiki/유검식)  
+    1.5 기타  
+        1.5.1 [발검](https://github.com/groun519/ManaField_wiki/wiki/발검)   -->
