@@ -4,7 +4,7 @@
 
 **1. 종족**  
 1.1 [인간](https://github.com/groun519/ManaField_wiki/wiki/인간)  
- 1.2 용족  
+  1.2 용족  
  1.2.1 [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)  
 
 <!--
@@ -17,8 +17,8 @@
 -->
 
 **2. 설정**  
-2.1 모험가  
- 2.1.1 [등급](https://github.com/groun519/ManaField_wiki/wiki/모험가등급)  
+ 2.1 모험가  
+  2.1.1 [등급](https://github.com/groun519/ManaField_wiki/wiki/모험가등급)  
 
 <!--
 2.2 질병  
