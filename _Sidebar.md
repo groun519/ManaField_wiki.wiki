@@ -35,11 +35,11 @@
 <!--   1.4. [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나-응용-요소)
    -->
 
-1. 원소 마법  
+<!-- 1. 원소 마법  
 2.1. 온도 관련  
  2.1.1. [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
  2.1.2. [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
- 2.1.3. [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
+ 2.1.3. [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)   -->
 
 # 검술
 <!--
