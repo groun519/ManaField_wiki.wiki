@@ -29,8 +29,7 @@
 # 마법
 
 [1](https://github.com/groun519/ManaField_wiki/wiki/마나#1.개요). [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)
-
- 1.1 [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)  
+ [1.1](https://github.com/groun519/ManaField_wiki/wiki/마나#1.1.마나-장). [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)
  1.2 [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)  
  1.3 [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)  
  1.4 [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)  
