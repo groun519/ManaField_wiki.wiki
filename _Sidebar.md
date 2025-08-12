@@ -1,5 +1,4 @@
->  !Mana Feild!
-
+> !Mana Feild!
 
 # 세계관
 
@@ -41,6 +40,16 @@
 # 마법
 
   - [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)
+
+<details>
+  <summary>마나 세부</summary>
+
+  - [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)
+  - [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)
+  - [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)
+  - [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)
+
+</details>
 
 ## 원소 마법
 
