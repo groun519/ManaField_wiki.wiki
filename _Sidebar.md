@@ -3,10 +3,10 @@
 # 세계관
 
 **1. 종족**  
- 1.1 인간족
+<!--  1.1 인간족
   1.1.1 [인간](https://github.com/groun519/ManaField_wiki/wiki/인간)  
  1.2 용족  
-  1.2.1 [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)  
+  1.2.1 [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)   -->
 
 <!--
 1.3 정령족  
@@ -18,8 +18,8 @@
 -->
 
 **2. 설정**  
- 2.1 모험가  
-  2.1.1 [등급](https://github.com/groun519/ManaField_wiki/wiki/모험가등급)  
+<!--  2.1 모험가  
+  2.1.1 [등급](https://github.com/groun519/ManaField_wiki/wiki/모험가등급)   -->
 
 <!--
 2.2 질병  
@@ -40,9 +40,9 @@
   2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
   2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
 
-<!--
-# 검술
 
+# 검술
+<!--
 **1. [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)**  
 1.1 중검  
  1.1.1 [중검식](https://github.com/groun519/ManaField_wiki/wiki/중검식)  
