@@ -4,8 +4,8 @@
 
 **1. 종족**  
 1.1 [인간](https://github.com/groun519/ManaField_wiki/wiki/인간)  
-  1.2 용족  
- 1.2.1 [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)  
+ 1.2 용족  
+  1.2.1 [드래곤](https://github.com/groun519/ManaField_wiki/wiki/드래곤)  
 
 <!--
 1.3 정령족  
@@ -28,16 +28,16 @@
 # 마법
 
 **1. [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)**  
-1.1 [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)  
-1.2 [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)  
-1.3 [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)  
-1.4 [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)  
+ 1.1 [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나_장)  
+ 1.2 [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나_입자)  
+ 1.3 [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나_결정화)  
+ 1.4 [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나_응용_요소)  
 
 **2. 원소 마법**  
-2.1 온도  
- 2.1.1 [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
- 2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
- 2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
+ 2.1 온도  
+  2.1.1 [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
+  2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
+  2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
 
 <!--
 # 검술
