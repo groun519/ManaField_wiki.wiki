@@ -41,7 +41,6 @@
   2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
   2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
 
-
 # 검술
 <!--
 **1. [검식](https://github.com/groun519/ManaField_wiki/wiki/검식)**  
