@@ -29,17 +29,17 @@
 # 마법
 
 1. [마나](https://github.com/groun519/ManaField_wiki/wiki/마나)  
- 1.1. [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나-장)  
- 1.2. [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나-입자)  
- 1.3. [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나-결정화)  
+1.1. [마나 장](https://github.com/groun519/ManaField_wiki/wiki/마나-장)  
+1.2. [마나 입자](https://github.com/groun519/ManaField_wiki/wiki/마나-입자)  
+1.3. [마나 결정화](https://github.com/groun519/ManaField_wiki/wiki/마나-결정화)  
 <!--   1.4. [마나 응용 요소](https://github.com/groun519/ManaField_wiki/wiki/마나-응용-요소)
    -->
 
 1. 원소 마법
- 2.1 온도  
-  2.1.1 [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
-  2.1.2 [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
-  2.1.3 [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
+2.1. 온도  
+ 2.1.1. [얼음 마법](https://github.com/groun519/ManaField_wiki/wiki/얼음마법)  
+ 2.1.2. [불 마법](https://github.com/groun519/ManaField_wiki/wiki/불마법)  
+ 2.1.3. [물 마법](https://github.com/groun519/ManaField_wiki/wiki/물마법)  
 
 # 검술
 <!--
