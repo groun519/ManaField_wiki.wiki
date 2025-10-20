@@ -328,7 +328,7 @@
     "links": true,
     "arrows": true,
     "folders": true,
-    "images": true,
+    "images": false,
     "icons": true,
     "focus": true,
     "shapes": true,
