@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "캐릭터/초고대/발렌.md",
+                "file": "캐릭터/페일.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "발렌"
+              "title": "페일"
             }
           }
         ]
@@ -33,7 +33,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "캐릭터/초고대/발렌.md",
+                "file": "캐릭터/페일.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -61,7 +61,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "발렌 그래프"
+              "title": "페일 그래프"
             }
           }
         ]
@@ -213,14 +213,14 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "95aa61e62c252943",
+  "active": "d29b81c11af91246",
   "lastOpenFiles": [
+    "캐릭터/딘.md",
+    "캐릭터/페일.md",
+    "캐릭터/초고대/페일.png",
     "Mana/마나.md",
-    "캐릭터/초고대/발렌.md",
     "Mana/마나-공명.md",
     "Mana/마나-결정화.md",
-    "캐릭터/초고대/발렌.png",
-    "캐릭터/초고대/딘.md",
     "캐릭터/초고대/ChatGPT Image 2025년 10월 21일 오전 03_06_49.png",
     "Template/캐릭터.md",
     "Template/캐릭터 양식.md",
