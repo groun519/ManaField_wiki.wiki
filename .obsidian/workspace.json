@@ -6,6 +6,7 @@
       {
         "id": "cd064fca7c18b61f",
         "type": "tabs",
+        "dimension": 55.647208121827404,
         "children": [
           {
             "id": "95aa61e62c252943",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "캐릭터/페일.md",
+                "file": "Magic/위계.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "페일"
+              "title": "위계"
             }
           }
         ]
@@ -26,6 +27,7 @@
       {
         "id": "168ac6efd6e1cb3b",
         "type": "tabs",
+        "dimension": 44.35279187817259,
         "children": [
           {
             "id": "0533d82d1faad8ec",
@@ -33,7 +35,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "캐릭터/페일.md",
+                "file": "Magic/위계.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -61,7 +63,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "페일 그래프"
+              "title": "위계 그래프"
             }
           }
         ]
@@ -213,16 +215,23 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d29b81c11af91246",
+  "active": "95aa61e62c252943",
   "lastOpenFiles": [
-    "캐릭터/딘.md",
-    "캐릭터/페일.md",
-    "캐릭터/초고대/페일.png",
+    "Magic/마법.md",
+    "Magic/위계.md",
     "Mana/마나.md",
-    "Mana/마나-공명.md",
     "Mana/마나-결정화.md",
-    "캐릭터/초고대/ChatGPT Image 2025년 10월 21일 오전 03_06_49.png",
+    "Mana/마나-장.md",
+    "Mana/마나-입자.md",
+    "Mana/마나-응용-요소.md",
+    "Mana/마나-공명.md",
     "Template/캐릭터.md",
+    "Magic",
+    "Mana/무제",
+    "캐릭터/페일.md",
+    "캐릭터/딘.md",
+    "캐릭터/초고대/페일.png",
+    "캐릭터/초고대/ChatGPT Image 2025년 10월 21일 오전 03_06_49.png",
     "Template/캐릭터 양식.md",
     "Untitled 1.md",
     "_Sidebar.md",
@@ -236,11 +245,6 @@
     "_Image",
     "Image",
     "Asset",
-    "새 폴더",
-    "캐릭터/초고대",
-    "Mana/마나-응용-요소.md",
-    "Mana/마나-입자.md",
-    "Mana/마나-장.md",
     "Mana_Field-WIKI.md",
     "Home.md",
     "마나 입자.md",
